@@ -1,4 +1,4 @@
-``
+```
 # Basic setup for Globus
 # One needs two pieces of software: 
 # 1) Install https://www.globus.org/globus-connect-personal
@@ -66,4 +66,4 @@ done < $downl_files
 
 #Example of a transfer of a single file (non recursive)
 #globus transfer $source_ep":scigoals/contsub_list.txt" $dest_ep":"$save_path"contsub_list.txt"
-``
+```
