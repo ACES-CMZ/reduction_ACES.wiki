@@ -33,14 +33,14 @@ File transfers using Globus can be done via web browser. If you'd prefer to do t
 
 # Transferring data
 ### Using the web browser
-To transfer a file/directory from the `ACES-HPG` endpoint to your personal endpoint:
+To transfer file(s) from the `ACES-HPG` endpoint to your personal endpoint:
 * Go to the file manager tab and navigate to the relevant path on `ACES-HPG`
 * Select the file(s) you wish to transfer and select "Transfer or Sync to ..." on the right-hand pop-out pane.
 * Select your personal endpoint and the destination directory, then hit the "Start >" button to initiate the transfer request. (In the examples below, my personal endpoint is called `ACES_QA`.)
 
 ![](https://github.com/d-l-walker/ACES_personal/blob/main/wiki_images/Screenshot%202022-02-03%20at%2011.48.55.png)
 
-To transfer a file/directory from your personal to endpoint the `ACES-HPG` endpoint:
+To transfer file(s) from your personal endpoint to the `ACES-HPG` endpoint:
 * Follow the same same steps as above, but using `ACES-HPG` as the destination endpoint (see below image as an example). 
 * **You must choose the `/upload/` folder as your destination on `ACES-HPG`**. This is the designated folder for uploading re-imaged or re-calibrated files, and the only folder for which you have write permissions.
 * To keep things tidy, please upload a folder titled `member.uid___A001_X15a0_XYZ` or similar, that contains all of the relevant products to be ingested.
