@@ -17,9 +17,20 @@ Our datasets are automatically processed and imaged by the ALMA pipeline, which 
 
 Each EB issue has a check-list for tracking purposes. On this list you should see a hyperlink that will take you to the weblog for that EB.
 
+### Task warnings
 The easiest place to begin the weblog review is in the "By Task" tab at the top of the page. This will show you a list of the tasks executed by the pipeline, along with a QA score and any relevant warnings for each task. See the example below:
 
-![](https://github.com/d-l-walker/ACES_personal/blob/main/wiki_images/Screenshot%202022-02-03%20at%2016.55.52.png)
+![](https://github.com/d-l-walker/ACES_personal/blob/main/wiki_images/Screenshot%202022-02-03%20at%2017.22.04.png)
+
+The main things to look out for here are warnings and low QA scores. In the above example, there are two amber warnings and one red. Amber warnings aren't always serious, but you should look into the task output to check. In this particular example, the two amber warnings are both related to an issue with the phase calibrator that is being discussed here: [https://github.com/ACES-CMZ/reduction_ACES/issues/6#issuecomment-1007434917](https://github.com/ACES-CMZ/reduction_ACES/issues/6#issuecomment-1007434917).
+
+The red warning in the above is a severe one: `QA tclean stopped to prevent divergence (stop code 5). Field: Sgr_A_star SPW: 24`. This is telling us that the cleaning started to diverge during the imaging process for the data cube for spectral window 24, and it will therefore need to be re-imaged. The peak intensity map below shows some weird structure that suggests divergence. 
+
+![](https://github.com/d-l-walker/ACES_personal/blob/main/wiki_images/Screenshot%202022-02-03%20at%2017.35.41.png)
+
+As a good example, check out the discussion and figures regarding divergence and how to address this in this issue: [https://github.com/ACES-CMZ/reduction_ACES/issues/8#issuecomment-969666330](https://github.com/ACES-CMZ/reduction_ACES/issues/8#issuecomment-969666330).
+
+### Pipeline images
 
 # Manual image inspection
 
