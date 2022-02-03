@@ -7,5 +7,5 @@
 
 [Accessing ACES data using the Command Line Interface (CLI)](https://github.com/ACES-CMZ/reduction_ACES/wiki/Script-and-instructions-to-access-ACES-data-using-the-Globus-Command-Line-Interface-(CLI))
 
-### QA guide
-TBD ...
+### General QA steps 
+[ACES data QA guide](https://github.com/ACES-CMZ/reduction_ACES/wiki/ACES-data-QA-guide)
