@@ -49,4 +49,4 @@ To transfer file(s) from your personal endpoint to the `ACES-HPG` endpoint:
 ![](https://github.com/d-l-walker/ACES_personal/blob/main/wiki_images/Screenshot%202022-02-03%20at%2011.49.43.png)
 
 ### Using the CLI
-You can also transfer files directly from the command line using the CLI. You can find some examples on our [our other wiki page here](https://github.com/ACES-CMZ/reduction_ACES/wiki/Script-and-instructions-to-access-ACES-data-using-the-Globus-Command-Line-Interface-(CLI)), as well as the [official CLI documentation.](https://docs.globus.org/cli/examples/). Again, if you are uploading files to `ACES-HPG`, **make sure to use the `/upload/` folder as your destination.**
+You can also transfer files directly from the command line using the CLI. You can find some examples on our [our other wiki page here](https://github.com/ACES-CMZ/reduction_ACES/wiki/Script-and-instructions-to-access-ACES-data-using-the-Globus-Command-Line-Interface-(CLI)), as well as the [official CLI documentation](https://docs.globus.org/cli/examples/). Again, if you are uploading files to `ACES-HPG`, **make sure to use the `/upload/` folder as your destination.**
