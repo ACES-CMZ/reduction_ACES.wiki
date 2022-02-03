@@ -43,10 +43,10 @@ To transfer file(s) from the `ACES-HPG` endpoint to your personal endpoint:
 To transfer file(s) from your personal endpoint to the `ACES-HPG` endpoint:
 * Follow the same same steps as above, but using `ACES-HPG` as the destination endpoint (see below image as an example). 
 * **You must choose the `/upload/` folder as your destination on `ACES-HPG`**. This is the designated folder for uploading re-imaged or re-calibrated files, and the only folder for which you have write permissions.
-* To keep things tidy, please upload a folder titled `member.uid___A001_X15a0_XYZ` or similar, that contains all of the relevant products to be ingested.
+* To keep things tidy, please upload a folder titled `member.uid___A001_X15a0_XYZ/` or similar, that contains all of the relevant products to be ingested.
 * Once your files have been uploaded, Adam will then move them to the appropriate directory that contains the original pipeline products.
 
 ![](https://github.com/d-l-walker/ACES_personal/blob/main/wiki_images/Screenshot%202022-02-03%20at%2011.49.43.png)
 
 ### Using the CLI
-You can also transfer files directly from the command line using the CLI. You can find some examples on our [our other wiki page here](https://github.com/ACES-CMZ/reduction_ACES/wiki/Script-and-instructions-to-access-ACES-data-using-GLOBUS), as well as the [official CLI documentation.](https://docs.globus.org/cli/examples/). Again, if you are uploading files to `ACES-HPG`, **make sure to use the `/upload/` folder as your destination.**
+You can also transfer files directly from the command line using the CLI. You can find some examples on our [our other wiki page here](https://github.com/ACES-CMZ/reduction_ACES/wiki/Script-and-instructions-to-access-ACES-data-using-the-Globus-Command-Line-Interface-(CLI)), as well as the [official CLI documentation.](https://docs.globus.org/cli/examples/). Again, if you are uploading files to `ACES-HPG`, **make sure to use the `/upload/` folder as your destination.**
