@@ -1,11 +1,11 @@
 # Contents
-[Getting started](https://github.com/ACES-CMZ/reduction_ACES/wiki/_new#getting-started)
+[Getting started](https://github.com/ACES-CMZ/reduction_ACES/wiki/ACES-data-QA-guide#getting-started)
 
-[Weblog review](https://github.com/ACES-CMZ/reduction_ACES/wiki/_new#weblog-review)
+[Weblog review](https://github.com/ACES-CMZ/reduction_ACES/wiki/ACES-data-QA-guide#weblog-review)
 
-[Manual image inspection](https://github.com/ACES-CMZ/reduction_ACES/wiki/_new#manual-image-inspection)
+[Manual image inspection](https://github.com/ACES-CMZ/reduction_ACES/wiki/ACES-data-QA-guide#manual-image-inspection)
 
-[Updating the GitHub issues](https://github.com/ACES-CMZ/reduction_ACES/wiki/_new#updating-the-github-issues)
+[Updating the GitHub issues](https://github.com/ACES-CMZ/reduction_ACES/wiki/ACES-data-QA-guide#updating-the-github-issues)
 
 # Getting started
 * All ACES Execution Blocks (EBs) can be found here: [https://github.com/ACES-CMZ/reduction_ACES/projects/1](https://github.com/ACES-CMZ/reduction_ACES/projects/1) 
