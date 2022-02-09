@@ -42,5 +42,14 @@ There are many figures and plots in the weblog, and it's good practice to at lea
      * Check the "Spectra" plots for each SPW. Look out for spurious signals, and whether any emission extends beyond the edge of the SPW. The baseline should be flat ~ 0. 
 
 # Manual image inspection
+While the weblog images are informative, it can also be useful to download the full images to inspect them in your viewer of choice. This is particularly useful for the SPW cubes, as the weblog only displays integrated and averaged maps. 
+
+This step is crucial if there are any warnings or apparent issues with the images. For example, if cleaning started to diverge for a SPW, you should step through the cube and make a note of the affected channel(s). 
+
+To download the pipeline image products locally, follow the steps outlined here: https://github.com/ACES-CMZ/reduction_ACES/wiki/Using-Globus-to-transfer-ACES-data. 
+
+For example, if you want to download the image products for the execution block `uid://A001/X15a0/Xae`, you would go to the following directory on `ACES-HPG` and select the relevant files to transfer to your local endpoint:
+
+`/rawdata/2021.1.00172.L/science_goal.uid___A001_X1590_X30a8/group.uid___A001_X1590_X30a9/member.uid___A001_X15a0_Xae/product/`
 
 # Updating the GitHub issues
