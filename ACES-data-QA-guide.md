@@ -53,3 +53,8 @@ For example, if you want to download the image products for the execution block 
 `/rawdata/2021.1.00172.L/science_goal.uid___A001_X1590_X30a8/group.uid___A001_X1590_X30a9/member.uid___A001_X15a0_Xae/product/`
 
 # Updating the GitHub issues
+Each execution block has its own issue here: https://github.com/ACES-CMZ/reduction_ACES/projects/1
+
+Please make sure to update the relevant issue with your summary of the weblog/image review. There is a checklist at the top of each issue, so please check any tasks that have been completed, and feel free to add any new tasks, e.g. "SPW X needs to be re-imaged to avoid divergence".
+
+You should add comments to the issue, making note of any warnings and issues that you have spotted, and include any images/screenshots that may be relevant. If you think that some of the data needs to be re-calibrated or re-imaged, please make a note of this and add a task to the checklist at the top of the issue.
