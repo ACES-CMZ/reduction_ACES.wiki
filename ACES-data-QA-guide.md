@@ -31,6 +31,15 @@ The red warning in the above is a severe one: `QA tclean stopped to prevent dive
 As a good example, check out the discussion and figures regarding divergence and how to address this in this issue: [https://github.com/ACES-CMZ/reduction_ACES/issues/8#issuecomment-969666330](https://github.com/ACES-CMZ/reduction_ACES/issues/8#issuecomment-969666330).
 
 ### Pipeline images
+There are many figures and plots in the weblog, and it's good practice to at least skim through most of them. For our purposes, the most important ones to review are:
+* The calibrator images, which should look well cleaned with a shape similar to that of the synthesised beam [21. hif_makeimages (cals)]
+* The find-continuum results. Continuum-only channel selection is shown in the "Average spectrum" plots. Look out for any line emission that may be contaminating these selected channels. [31. hif_findcont]
+* The full continuum image. Click "View other QA images" for more images. The continuum should look well cleaned, with no signs of divergence. Check that the residual and clean mask look acceptable. 
+* The image cubes for each spectral window (SPW). For each SPW, click "View other QA images" for more images. [38. hif_makeimages (cube)] 
+     * The image should look well cleaned, with no signs of divergence. 
+     * The residual should not have much significant structure/signal. 
+     * The line-free moment 0 & 8 images should look fairly uniform and free of structure/signal. If the moments do have signal, this is probably a sign that the continuum channel selection contains line emission and should be revised. This will typically be accompanied by the warning: `! QA MOM8 FC image for field Sgr_A_star spw X with a peak SNR of Y indicates that there may be residual line emission in the findcont channels.` 
+     * Check the "Spectra" plots for each SPW. Look out for spurious signals, and whether any emission extends beyond the edge of the SPW. The baseline should be flat ~ 0. 
 
 # Manual image inspection
 
