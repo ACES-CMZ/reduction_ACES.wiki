@@ -33,6 +33,8 @@ File transfers using Globus can be done via web browser. If you'd prefer to do t
 
 # Transferring data
 ### Using the web browser
+_Note: You can do this from any browser on any machine. As long as your personal endpoint it connected, you can use a different machine to submit the transfer request to your endpoint._
+
 To transfer file(s) from the `ACES-HPG` endpoint to your personal endpoint:
 * Go to the file manager tab and navigate to the relevant path on `ACES-HPG`
 * Select the file(s) you wish to transfer and select "Transfer or Sync to ..." on the right-hand pop-out pane.
