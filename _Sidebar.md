@@ -3,7 +3,7 @@
 [Home](https://github.com/ACES-CMZ/reduction_ACES/wiki)
 
 ### Globus
-[Using Globus to transfer ACES data](https://github.com/ACES-CMZ/reduction_ACES/wiki/Using-Globus-to-transfer-ACES-data)
+[Using Globus to transfer ACES data](https://github.com/ACES-CMZ/reduction_ACES/wiki/Using-Globus-to-transfer-ACES-data-(Linux))
 
 [Accessing ACES data using the Command Line Interface (CLI)](https://github.com/ACES-CMZ/reduction_ACES/wiki/Script-and-instructions-to-access-ACES-data-using-the-Globus-Command-Line-Interface-(CLI))
 
