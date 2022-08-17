@@ -7,6 +7,8 @@
 
 [Updating the GitHub issues](https://github.com/ACES-CMZ/reduction_ACES/wiki/ACES-data-QA-guide#updating-the-github-issues)
 
+[Updating clean parameter json files]()
+
 # Getting started
 * All ACES Execution Blocks (EBs) can be found here: [https://github.com/ACES-CMZ/reduction_ACES/projects/1](https://github.com/ACES-CMZ/reduction_ACES/projects/1) 
 * EBs that are in the [Delivered Execution Blocks](https://github.com/ACES-CMZ/reduction_ACES/projects/1#column-16689601) column are ready for QA.
@@ -58,3 +60,20 @@ Each execution block has its own issue here: https://github.com/ACES-CMZ/reducti
 Please make sure to update the relevant issue with your summary of the weblog/image review. There is a checklist at the top of each issue, so please check any tasks that have been completed, and feel free to add any new tasks, e.g. "SPW X needs to be re-imaged to avoid divergence".
 
 You should add comments to the issue, making note of any warnings and issues that you have spotted, and include any images/screenshots that may be relevant. If you think that some of the data needs to be re-calibrated or re-imaged, please make a note of this and add a task to the checklist at the top of the issue.
+
+# Updating clean parameter JSON files
+
+When you re-image a file, we need to preserve the clean commands used in the [`override_tclean_commands.json`](https://github.com/ACES-CMZ/reduction_ACES/blob/main/aces/pipeline_scripts/override_tclean_commands.json) file.  Edits to this file should be submitted as a pull request.
+
+Common updates needed include:
+* Undoing size mitigation by adding spw33 to the list - this should be handled [automatically](https://github.com/ACES-CMZ/reduction_ACES/blob/main/aces/pipeline_scripts/generate_spw33_commands.py), but sometimes updates may be needed
+* Increasing `cyclefactor` or making other small tweaks to fix divergence issues.  Usually you can increase from 1->1.5, but sometimes higher values (~2-4) are required.  Deciding on the right parameter is more art than science.
+* Undoing size mitigation by making the channel spacing 1x instead of downsampled-by-2x.  This requires modifying the `nchan` and `width` parameters and probably the `threshold` should be decreased by a factor of ~sqrt(2).
+
+Do a syntax check on this file before submitting - you can use the command-line tool jq, i.e., do jq . override_tclean_commands.json. You can also try loading the file into python with
+
+```python
+import json
+with open('override_tclean_commands.json', 'r') as fh:
+    data = json.load(fh)
+```
