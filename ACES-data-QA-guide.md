@@ -7,7 +7,7 @@
 
 [Updating the GitHub issues](https://github.com/ACES-CMZ/reduction_ACES/wiki/ACES-data-QA-guide#updating-the-github-issues)
 
-[Updating clean parameter json files]()
+[Updating clean parameter json files](#updating-clean-parameter-json-files)
 
 # Getting started
 * All ACES Execution Blocks (EBs) can be found here: [https://github.com/ACES-CMZ/reduction_ACES/projects/1](https://github.com/ACES-CMZ/reduction_ACES/projects/1) 
