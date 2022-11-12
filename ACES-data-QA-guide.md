@@ -68,7 +68,7 @@ When you re-image a file, we need to preserve the clean commands used in the [`o
 Common updates needed include:
 * Undoing size mitigation by adding spw33 to the list - this should be handled [automatically](https://github.com/ACES-CMZ/reduction_ACES/blob/main/aces/pipeline_scripts/generate_spw33_commands.py), but sometimes updates may be needed
 * Increasing `cyclefactor` or making other small tweaks to fix divergence issues.  Usually you can increase from 1->1.5, but sometimes higher values (~2-4) are required.  Deciding on the right parameter is more art than science.
-* Undoing size mitigation by making the channel spacing 1x instead of downsampled-by-2x.  This requires modifying the `nchan` and `width` parameters and probably the `threshold` should be decreased by a factor of ~sqrt(2).
+* Undoing size mitigation by making the channel spacing 1x instead of downsampled-by-2x.  This requires modifying the `nchan` and `width` parameters and probably the `threshold` should be increased by a factor of ~sqrt(2).
 
 Do a syntax check on this file before submitting - you can use the command-line tool jq, i.e., do jq . override_tclean_commands.json. You can also try loading the file into python with
 
