@@ -9,6 +9,8 @@
 
 [Updating clean parameter json files](#updating-clean-parameter-json-files)
 
+[Uploading Updated Data](#uploading-updated-data)
+
 # Getting started
 * All ACES Execution Blocks (EBs) can be found here: [https://github.com/ACES-CMZ/reduction_ACES/projects/1](https://github.com/ACES-CMZ/reduction_ACES/projects/1) 
 * EBs that are in the [Delivered Execution Blocks](https://github.com/ACES-CMZ/reduction_ACES/projects/1#column-16689601) column are ready for QA.
