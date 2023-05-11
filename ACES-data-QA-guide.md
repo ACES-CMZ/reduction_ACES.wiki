@@ -77,3 +77,13 @@ import json
 with open('override_tclean_commands.json', 'r') as fh:
     data = json.load(fh)
 ```
+
+
+# Uploading updated data
+
+If you have a completed clean cube that you've imaged locally, you can upload it to globus.  If you do, note where you uploaded it in the appropriate github issue.
+
+Then, a UF person (Adam or Nazar) will rename and/or move the file to the `reclean/` directory under the `member.../` directory and will symlink the files using this command:
+`for fn in ../../reclean/*; do ln -s $fn $(basename ${fn/.reclean/}); done`
+
+The idea is that the `reclean` data should never be deleted (since they were human-made) even if the rest of the folders need to be removed for pipeline re-running in the future.
