@@ -63,6 +63,42 @@ Please make sure to update the relevant issue with your summary of the weblog/im
 
 You should add comments to the issue, making note of any warnings and issues that you have spotted, and include any images/screenshots that may be relevant. If you think that some of the data needs to be re-calibrated or re-imaged, please make a note of this and add a task to the checklist at the top of the issue.
 
+# Manual reclean 
+
+Where to find on globus
+
+tclean script, for example: 
+
+`/data/2021.1.00172.L/science_goal.uid___A001_X1590_X30a8/group.uid___A001_X1590_X30a9/member.uid___A001_X15a0_X130/calibrated/working/tclean_cube_pars_Sgr_A_st_y_03_TM1_spw33.py `
+
+`/data/2021.1.00172.L/science_goal.uid___A001_X1590_X30a8/group.uid___A001_X1590_X30a9/member.uid___A001_X15a0_X130/calibrated/uid___A002_Xf53eeb_X3071.ms`
+
+
+[More information needed here]
+
+Note: 
+
+```
+• A calibrated MS for each ASDM with a name like uid___A00X_XXXX_XXX.ms. This ms
+includes both calibrator and science data and all spectral windows, with the raw data in
+the DATA column, and the calibrated continuum + line data in the CORRECTED column.
+
+• The science-target only MS (uid___A00X_XXXX_XXX_target.ms), now with the
+calibrated continuum + line data in the DATA column, and the calibrated continuum
+subtracted data in the CORRECTED column. 
+```
+
+From 4.3.3 here: https://almascience.nrao.edu/processing/documents-and-tools/alma-science-pipeline-users-guide-casa-4-7.2
+
+This is correct for PL version 6.2.1-7. But for 6.4.1.12 the naming conventions are different:
+
+```
+• In preparation for self-calibration capability in a future release, 
+hif_mstransform creates a "*_targets.ms" that includes the science target 
+data with no continuum subtracted, and now also a "*_targets_line.ms" measurement 
+set that has the continuum subtracted.
+```
+
 # Updating clean parameter JSON files
 
 When you re-image a file, we need to preserve the clean commands used in the [`override_tclean_commands.json`](https://github.com/ACES-CMZ/reduction_ACES/blob/main/aces/pipeline_scripts/override_tclean_commands.json) file.  Edits to this file should be submitted as a pull request.
