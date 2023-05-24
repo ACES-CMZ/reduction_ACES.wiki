@@ -65,7 +65,9 @@ You should add comments to the issue, making note of any warnings and issues tha
 
 # Manual reclean 
 
-### Where to find on globus
+### Please use CASA version casa-6.4.1-12-pipeline-2022.2.0.68 when re-imaging in order to maintain consistency.
+
+#### Where to find on globus
 
 Every 12m and 7m SB has tclean scripts for each SPW, for example: 
 
