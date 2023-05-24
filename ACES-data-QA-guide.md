@@ -67,13 +67,13 @@ You should add comments to the issue, making note of any warnings and issues tha
 
 ### Where to find on globus
 
-Each SB has tclean scripts for each SPW, for example: 
+Every 12m and 7m SB has tclean scripts for each SPW, for example: 
 
 `/data/2021.1.00172.L/science_goal.uid___A001_X1590_X30a8/group.uid___A001_X1590_X30a9/member.uid___A001_X15a0_X130/calibrated/working/tclean_cube_pars_Sgr_A_st_y_03_TM1_spw33.py `
 
 You can simply re-run this script, changing parameters as necessary.
 
-The measurement sets needed for cleaning can be found in the `/calibrated/` directory for each SB, e.g.:
+The measurement sets needed for cleaning can be found in the `/calibrated/working/` directory for each SB, e.g.:
 
 `/data/2021.1.00172.L/science_goal.uid___A001_X1590_X30a8/group.uid___A001_X1590_X30a9/member.uid___A001_X15a0_X130/calibrated/working/uid___A002_Xf53eeb_X3071_target.ms`
 
