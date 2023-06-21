@@ -154,7 +154,7 @@ git commit -m "Update clean parameters for re-imaging"
 12. Click on the "New pull request" button next to the branch name.
 13. Review the changes in the pull request and provide any additional information or context if needed.
 14. Click on the "Create pull request" button to submit the pull request.
-15. Wait for the repository maintainers to review your changes. They may ask for further modifications or provide feedback.
+15. Wait for the repository maintainers (Adam) to review your changes. They may ask for further modifications or provide feedback.
 16. Once the pull request is approved and merged, the clean parameter JSON files will be updated with your changes.
 
 Note: It's always a good practice to keep your forked repository in sync with the original repository to avoid conflicts. You can refer to the GitHub documentation on how to sync a forked repository for more information.
