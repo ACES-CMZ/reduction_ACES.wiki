@@ -108,7 +108,9 @@ set that has the continuum subtracted.
 
 ## How to update JSON files in github via pull request
 
-When you re-image a file, we need to preserve the clean commands used in the [`override_tclean_commands.json`](https://github.com/ACES-CMZ/reduction_ACES/blob/main/aces/pipeline_scripts/override_tclean_commands.json) file. **Edits to this file *should be submitted as a pull request**. 
+When you re-image a file, we need to preserve the clean commands used in the [`override_tclean_commands.json`](https://github.com/ACES-CMZ/reduction_ACES/blob/main/aces/pipeline_scripts/override_tclean_commands.json) file. 
+
+**Edits to this file should be submitted as a pull request.**
 
 Follow the steps below to update the clean parameter JSON files via a GitHub pull request:
 
