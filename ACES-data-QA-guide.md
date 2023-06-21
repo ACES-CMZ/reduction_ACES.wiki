@@ -106,11 +106,11 @@ set that has the continuum subtracted.
 
 # Updating clean parameter JSON files
 
-## How to update JSON files in github via pull request
+## How to update JSON files in github via [pull request](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests)
 
 When you re-image a file, we need to preserve the clean commands used in the [`override_tclean_commands.json`](https://github.com/ACES-CMZ/reduction_ACES/blob/main/aces/pipeline_scripts/override_tclean_commands.json) file. 
 
-**Edits to this file should be submitted as a pull request.**
+**Edits to this file should be submitted as a [pull request](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests).**
 
 Follow the steps below to update the clean parameter JSON files via a GitHub pull request:
 
