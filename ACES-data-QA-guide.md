@@ -106,20 +106,68 @@ set that has the continuum subtracted.
 
 # Updating clean parameter JSON files
 
-When you re-image a file, we need to preserve the clean commands used in the [`override_tclean_commands.json`](https://github.com/ACES-CMZ/reduction_ACES/blob/main/aces/pipeline_scripts/override_tclean_commands.json) file.  Edits to this file should be submitted as a pull request.
+## How to update JSON files in github via pull request
 
-Common updates needed include:
-* Undoing size mitigation by adding spw33 to the list - this should be handled [automatically](https://github.com/ACES-CMZ/reduction_ACES/blob/main/aces/pipeline_scripts/generate_spw33_commands.py), but sometimes updates may be needed
-* Increasing `cyclefactor` or making other small tweaks to fix divergence issues.  Usually you can increase from 1->1.5, but sometimes higher values (~2-4) are required.  Deciding on the right parameter is more art than science.
-* Undoing size mitigation by making the channel spacing 1x instead of downsampled-by-2x.  This requires modifying the `nchan` and `width` parameters and probably the `threshold` should be increased by a factor of ~sqrt(2).
+When you re-image a file, we need to preserve the clean commands used in the [`override_tclean_commands.json`](https://github.com/ACES-CMZ/reduction_ACES/blob/main/aces/pipeline_scripts/override_tclean_commands.json) file. Edits to this file *should be submitted as a pull request*. Follow the steps below to update the clean parameter JSON files via a GitHub pull request:
 
-Do a syntax check on this file before submitting - you can use the command-line tool jq, i.e., do jq . override_tclean_commands.json. You can also try loading the file into python with
+1. Fork the ACES-CMZ/reduction_ACES repository by clicking on the "Fork" button at the top right corner of the repository page. This creates a copy of the repository in your GitHub account.
+
+2. Clone your forked repository to your local machine using Git. Open a terminal or Git Bash and run the following command:
+```
+git clone https://github.com/your-username/reduction_ACES.git
+```
+Replace `your-username` with your GitHub username.
+
+3. Navigate to the cloned repository:
+```
+cd reduction_ACES
+```
+
+4. Create a new branch to make your changes:
+```
+git checkout -b update-clean-parameters
+```
+Replace `update-clean-parameters` with a descriptive branch name.
+5. Open the `override_tclean_commands.json` file in a text editor of your choice.
+
+6. Make the necessary updates to the clean commands, such as undoing size mitigation, adjusting cyclefactor, or modifying channel spacing.
+
+7. Save the changes to the file.
+
+8. Add the modified file to the staging area:
+```
+git add aces/pipeline_scripts/override_tclean_commands.json
+```
+9. Commit the changes with a descriptive commit message:
+```
+git commit -m "Update clean parameters for re-imaging"
+```
+10. Push the changes to your forked repository:
+ ```
+ git push origin update-clean-parameters
+ ```
+11. Visit your forked repository on GitHub and switch to the `update-clean-parameters` branch.
+12. Click on the "New pull request" button next to the branch name.
+13. Review the changes in the pull request and provide any additional information or context if needed.
+14. Click on the "Create pull request" button to submit the pull request.
+15. Wait for the repository maintainers to review your changes. They may ask for further modifications or provide feedback.
+16. Once the pull request is approved and merged, the clean parameter JSON files will be updated with your changes.
+
+Note: It's always a good practice to keep your forked repository in sync with the original repository to avoid conflicts. You can refer to the GitHub documentation on how to sync a forked repository for more information.
+
+Note: Do a syntax check on this file before submitting - you can use the command-line tool jq, i.e., do jq . override_tclean_commands.json. You can also try loading the file into python with
 
 ```python
 import json
 with open('override_tclean_commands.json', 'r') as fh:
     data = json.load(fh)
 ```
+
+## Common updates needed include:
+
+* Undoing size mitigation by adding spw33 to the list - this should be handled [automatically](https://github.com/ACES-CMZ/reduction_ACES/blob/main/aces/pipeline_scripts/generate_spw33_commands.py), but sometimes updates may be needed
+* Increasing `cyclefactor` or making other small tweaks to fix divergence issues.  Usually you can increase from 1->1.5, but sometimes higher values (~2-4) are required.  Deciding on the right parameter is more art than science.
+* Undoing size mitigation by making the channel spacing 1x instead of downsampled-by-2x.  This requires modifying the `nchan` and `width` parameters and probably the `threshold` should be increased by a factor of ~sqrt(2).
 
 
 # Uploading updated data
