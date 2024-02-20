@@ -1,6 +1,6 @@
 # Getting started
 ### Joining & navigating
-The first step is to give Adam your email address. Once added, you will receive an invitation to our `ACES` group. Follow the link and register to join the group. Once this has been approved, you should see `ACES` under the `Groups`. If you navigate the the "Endpoints" tab, you should see `ACES-HPG`.
+The first step is to give Adam Ginsburg or Dan Walker your email address. Once added, you will receive an invitation to our `ACES` group. Follow the link and register to join the group. Once this has been approved, you should see `ACES` under the `Groups`. If you navigate the the "Endpoints" tab, you should see `ACES-HPG`.
 
 To navigate the directories containing ACES data and related products, go to `File Manager > Collection:ACES-HPG > Path:/` and you should see this:
 
