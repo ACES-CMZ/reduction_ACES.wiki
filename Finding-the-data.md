@@ -41,3 +41,5 @@ Note that you can also perform direct downloads, though with limitations. You ca
 ### Command Line Interface (CLI)
 
 If you want to do batch transfers, or otherwise don't want to deal with the tedious task of manually navigating through the many subdirectories to find the files you need, you can easily script the process using the [Globus CLI](https://docs.globus.org/cli/examples/).
+
+You can find an example shell script for doing this [here](https://github.com/ACES-CMZ/reduction_ACES/blob/main/aces/retrieval_scripts/globus_cli_template.sh). This example script transfers all 12m HNCO cubes to your personal endpoint by looping through the CSV file mentioned above, searching for all cubes matching the filter, and then initiating the transfers. Note that there is a limit of 100 active transfers. If your script attempts to submit more than this, any requests beyond this limit will be rejected.
