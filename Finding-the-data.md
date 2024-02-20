@@ -25,6 +25,14 @@ For reference, a mosaic of the ACES coverage and corresponding field names ('a',
 * There are a lot of files here, but you can filter/sort to find exactly what you're looking for. In this case:
 * Cube = `uid___A001_X15a0_X190.s38_0.Sgr_A_star_sci.spw29.cube.I.iter1.image.pbcor.statcont.contsub.fits`
      * This is the primary beam corrected, continuum-subtracted cube for SPW29 of our desired MOUS
+     * `uid___A001_X15a0_X190` -> MOUS ID
+     * `s38_0` -> ALMA pipeline stage 38
+     * `Sgr_A_star_` -> field name (not the most useful in hindsight)
+     * `sci.spw29` -> science spectral window 29 (the 12m SPW which contains HCO+)
+     * `iter1` -> indicates that this has been cleaned (`iter0` indicates dirty image)
+     * `pbcor` -> primary beam corrected
+     * `statcont.contsub` -> continuum subtraction has been performed using [STATCONT](https://github.com/radio-astro-tools/statcont)
+
 
 #### Mosaics
 
