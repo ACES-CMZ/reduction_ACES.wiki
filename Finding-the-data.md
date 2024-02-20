@@ -29,3 +29,15 @@ For reference, a mosaic of the ACES coverage and corresponding field names ('a',
 #### Mosaics
 
 If instead you want the full ACES mosaics, simply go to `/mosaics/` (again on `ACES - HPG`), and then go to either `/continuum/` or `/cubes/`. The filenames here are more intuitive, though for the cubes, some of them have downsampled in their names to indicate that they have been downsampled spatially and/or spectrally. This has been done to minimise the file sizes to make them more manageable. We are looking into approaches to make the data cubes more manageable without degrading the resolution too much.
+
+## How: it depends ...
+
+### Web interface 
+
+Please see our guide [here](https://github.com/ACES-CMZ/reduction_ACES/wiki/Using-Globus-to-transfer-ACES-data-(Linux)#using-the-web-browser) for an overview on how to transfer data via the Globus website. In brief, you need to have a personal endpoint set up, to which you can initiate a file transfer(s).
+
+Note that you can also perform direct downloads, though with limitations. You can only download files, not directories, and only one at a time.
+
+### Command Line Interface (CLI)
+
+If you want to do batch transfers, or otherwise don't want to deal with the tedious task of manually navigating through the many subdirectories to find the files you need, you can easily script the process using the [Globus CLI](https://docs.globus.org/cli/examples/).
