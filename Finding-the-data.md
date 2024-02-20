@@ -16,4 +16,16 @@ Here you will find a lot of different directories starting with `member.uid___A0
 * [This markdown table](https://github.com/ACES-CMZ/reduction_ACES/blob/main/aces/data/tables/SB_naming.md) containing all of the fields and their corresponding 12m/7m/TP MOUS IDs
 * Or [this CSV file](https://github.com/ACES-CMZ/reduction_ACES/blob/main/aces/data/tables/aces_SB_uids.csv) containing broadly the same information
 
-For reference, a mosaic of the ACES coverage and corresponding field names ('a', 'b', etc.) can be found [here](https://data.rc.ufl.edu/secure/adamginsburg/ACES/mosaics/mosaic_number_and_letter_map_withgrid.png).
+For reference, a mosaic of the ACES coverage and corresponding field names ('a', 'b', etc.) can be found [here](https://data.rc.ufl.edu/secure/adamginsburg/ACES/mosaics/mosaic_number_and_letter_map_withgrid.png). And a list of the different lines covered, and their corresponding spectral windows can be found [here](https://github.com/ACES-CMZ/reduction_ACES/blob/main/aces/data/tables/linelist.csv).
+
+**Example**: let's say you wanted to get the 12m HCO+ cube for the Brick (field `ao`/41). Using the above tables:
+* MOUS ID = `X15a0_X190` & SPW = 29
+* Go to the above base path + `member.uid___A001_X15a0_X190`
+* Go to the `calibrated/working/` directory -- **this is where the data products live**
+* There are a lot of files here, but you can filter/sort to find exactly what you're looking for. In this case:
+* Cube = `uid___A001_X15a0_X190.s38_0.Sgr_A_star_sci.spw29.cube.I.iter1.image.pbcor.statcont.contsub.fits`
+     * This is the primary beam corrected, continuum-subtracted cube for SPW29 of our desired MOUS
+
+#### Mosaics
+
+If instead you want the full ACES mosaics, simply go to `/mosaics/` (again on `ACES - HPG`), and then go to either `/continuum/` or `/cubes/`. The filenames here are more intuitive, though for the cubes, some of them have downsampled in their names to indicate that they have been downsampled spatially and/or spectrally. This has been done to minimise the file sizes to make them more manageable. We are looking into approaches to make the data cubes more manageable without degrading the resolution too much.
