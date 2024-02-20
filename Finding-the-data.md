@@ -18,7 +18,7 @@ Here you will find a lot of different directories starting with `member.uid___A0
 
 For reference, a mosaic of the ACES coverage and corresponding field names ('a', 'b', etc.) can be found [here](https://data.rc.ufl.edu/secure/adamginsburg/ACES/mosaics/mosaic_number_and_letter_map_withgrid.png). And a list of the different lines covered, and their corresponding spectral windows can be found [here](https://github.com/ACES-CMZ/reduction_ACES/blob/main/aces/data/tables/linelist.csv).
 
-**Example**: let's say you wanted to get the 12m HCO+ cube for the Brick (field `ao`/41). Using the above tables:
+**Example**: let's say you wanted to get the 12m HCO+ cube for the Brick (field ao/41). Using the above tables:
 * MOUS ID = `X15a0_X190` & SPW = 29
 * Go to the above base path + `member.uid___A001_X15a0_X190`
 * Go to the `calibrated/working/` directory -- **this is where the data products live**
@@ -36,7 +36,7 @@ For reference, a mosaic of the ACES coverage and corresponding field names ('a',
 
 #### Mosaics
 
-If instead you want the full ACES mosaics, simply go to `/mosaics/` (again on `ACES - HPG`), and then go to either `/continuum/` or `/cubes/`. The filenames here are more intuitive, though for the cubes, some of them have downsampled in their names to indicate that they have been downsampled spatially and/or spectrally. This has been done to minimise the file sizes to make them more manageable. We are looking into approaches to make the data cubes more manageable without degrading the resolution too much.
+If instead you want the full ACES mosaics, simply go to `/mosaics/` (again on `ACES - HPG`), and then go to either `/continuum/` or `/cubes/`. The filenames here are more intuitive, though for the cubes, some of them have 'downsampled' in their names to indicate that they have been downsampled spatially and/or spectrally. This has been done to minimise the file sizes to make them more manageable. We are looking into approaches to make the data cubes more manageable without degrading the resolution too much.
 
 ## How: it depends ...
 
