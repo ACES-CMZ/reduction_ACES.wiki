@@ -44,10 +44,12 @@ If instead you want the full ACES mosaics, simply go to `/mosaics/` (again on `A
 
 Please see our guide [here](https://github.com/ACES-CMZ/reduction_ACES/wiki/Using-Globus-to-transfer-ACES-data-(Linux)#using-the-web-browser) for an overview on how to transfer data via the Globus website. In brief, you need to have a personal endpoint set up, to which you can initiate a file transfer(s).
 
-Note that you can also perform direct downloads, though with limitations. You can only download files, not directories, and only one at a time.
+Note that you can also perform direct downloads without an endpoint, though with limitations. You can only download files, not directories, and only one at a time.
 
 ### Command Line Interface (CLI)
 
-If you want to do batch transfers, or otherwise don't want to deal with the tedious task of manually navigating through the many subdirectories to find the files you need, you can easily script the process using the [Globus CLI](https://docs.globus.org/cli/examples/).
+If you want to do batch transfers, or otherwise don't want to manually navigate through the many subdirectories to find the files you need each time, you can script the process using the [Globus CLI](https://docs.globus.org/cli/examples/). This takes a little more time to set up and does require some bash scripting, but once you get the hang of it it's very easy to automate bulk transfers.
 
-You can find an example shell script for doing this [here](https://github.com/ACES-CMZ/reduction_ACES/blob/main/aces/retrieval_scripts/globus_cli_template.sh). This example script transfers all 12m HNCO cubes to your personal endpoint by looping through the CSV file mentioned above, searching for all cubes matching the filter, and then initiating the transfers. Note that there is a limit of 100 active transfers. If your script attempts to submit more than this, any requests beyond this limit will be rejected.
+You can find an example shell script for doing this [here](https://github.com/ACES-CMZ/reduction_ACES/blob/main/aces/retrieval_scripts/globus_cli_template.sh). This example script transfers all 12m HNCO cubes to your personal endpoint by looping through the CSV file mentioned above, searching for all cubes matching the filter, and then initiating the transfers. 
+
+Note that whether you are using the website or the CLI, there is a limit of 100 active transfers. If you attempt to submit more than 100 transfers in quick succession, any requests beyond this limit will be rejected.
