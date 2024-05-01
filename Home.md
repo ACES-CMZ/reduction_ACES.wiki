@@ -7,7 +7,11 @@ Welcome to the reduction_ACES wiki!
 
 ### Globus
 
-[Using Globus to transfer ACES data (Linux)](https://github.com/ACES-CMZ/reduction_ACES/wiki/Using-Globus-to-transfer-ACES-data-(Linux))
+[Finding the data on Globus](https://github.com/ACES-CMZ/reduction_ACES/wiki/Finding-the-data)
+
+This wiki provides an overview of finding specific data products for individual fields, spectral windows, molecular lines, mosaics, etc.
+
+[Using Globus to transfer ACES data](https://github.com/ACES-CMZ/reduction_ACES/wiki/Using-Globus-to-transfer-ACES-data-(Linux))
 
 This wiki provides detailed instructions on how to get started, navigate the ACES data directories, set up personal endpoints, and utilize Globus for efficient data transfers. Whether you prefer using a web browser or the command line interface (CLI), you'll find step-by-step instructions and helpful resources to facilitate seamless transfers between the ACES-HPG endpoint and your personal endpoint.
 
