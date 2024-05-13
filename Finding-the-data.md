@@ -4,8 +4,23 @@ All ACES data is hosted at the University of Florida and is accessible via Globu
 
 ### But _where_ on Globus?
 
-#### Individual regions
-If you want to download images for specific fields, you need to:
+#### Feathered cubes (individual regions)
+
+To find the feathered 12m+7m+TP data products:
+
+* Go to the file manager tab
+* Select Collection = `ACES - HPG`
+* Go to `/upload/Feather_12m_7m_TP/`
+
+Here you will see sub-directories for each of the SPWs. Within these are directories for cubes and moments. The cubes all have the following naming convention:
+
+`Sgr_A_st_XYZ.TP_7M_12M_feather_all.SPW123.image.statcont.contsub.fits`
+
+where `XYZ` should be replaced with the ACES region, and `SPW123` with the spectral window.
+
+#### Non-feathered products (individual regions)
+
+If you want to download images for specific fields (non-feathered), you need to:
 
 * Go to the file manager tab
 * Select Collection = `ACES - HPG` 
