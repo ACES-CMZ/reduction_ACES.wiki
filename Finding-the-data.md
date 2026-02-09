@@ -10,13 +10,15 @@ To find the feathered 12m+7m+TP data products:
 
 * Go to the file manager tab
 * Select Collection = `ACES - HPG`
-* Go to `/upload/Feather_12m_7m_TP/`
+* Go to `/products_for_ALMA/`
 
-Here you will see sub-directories for each of the SPWs. Within these are directories for cubes and moments. The cubes all have the following naming convention:
+Here you will see sub-directories for each of the target regions.  They contain files as labeled in the data paper.
 
-`Sgr_A_st_XYZ.TP_7M_12M_feather_all.SPW123.image.statcont.contsub.fits`
+For example,
+`member.uid___A001_X1590_X30aa.lp_slongmore.G000.073p0.184.12m.86.0-86.4GHz.cube.pbcor.fits`
 
-where `XYZ` should be replaced with the ACES region, and `SPW123` with the spectral window.
+full path:
+`/products_for_ALMA/member.uid___A001_X1590_X30aa.lp_slongmore.a/member.uid___A001_X1590_X30aa.lp_slongmore.G000.073p0.184.12m.86.0-86.4GHz.cube.pbcor.fits`
 
 #### Non-feathered products (individual regions)
 
@@ -52,6 +54,11 @@ For reference, a mosaic of the ACES coverage and corresponding field names ('a',
 #### Mosaics
 
 If instead you want the full ACES mosaics, simply go to `/mosaics/` (again on `ACES - HPG`), and then go to either `/continuum/` or `/cubes/`. The filenames here are more intuitive, though for the cubes, some of them have 'downsampled' in their names to indicate that they have been downsampled spatially and/or spectrally. This has been done to minimise the file sizes to make them more manageable. We are looking into approaches to make the data cubes more manageable without degrading the resolution too much.
+
+There are also renamed versions of these cubes and ICRS-reprojected versions in
+
+ * `products_for_alma/group.uid___A001_X1590_X30a9.lp_slongmore.galactic`
+ * `products_for_alma/group.uid___A001_X1590_X30a9.lp_slongmore`
 
 ## How: it depends ...
 
